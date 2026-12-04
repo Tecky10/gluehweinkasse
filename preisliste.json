@@ -1,0 +1,15 @@
+{
+  "hinweis": "* Schuss: Amaretto, Weinbrand oder Rum",
+  "artikel": [
+    { "name": "Erbsensuppe", "preis": 5.00 },
+    { "name": "Glühwein", "preis": 3.50 },
+    { "name": "Kakao mit Sahne", "preis": 3.00 },
+    { "name": "Heißer Apfel (alkoholfrei)", "preis": 2.00 },
+    { "name": "mit Schuss*", "preis": 1.00 },
+    { "name": "Pils / Radler", "preis": 3.00 },
+    { "name": "Wasser", "preis": 2.50 },
+    { "name": "Sasse Sechser", "preis": 2.00 },
+    { "name": "Ziehsel Nusslikör", "preis": 2.00 },
+    { "name": "warmer Ziehsel mit Sahne", "preis": 2.50 }
+  ]
+}
